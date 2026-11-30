@@ -4,6 +4,8 @@
 
 ### Development
 
+- Lint toolchain: eslint 10, neostandard 0.14.1, eslint-plugin-react-hooks 7.1.1 and eslint-plugin-react-refresh 0.5.8
+  (dev only). The new `react-hooks/set-state-in-effect` rule is turned off in `eslint.config.js` (one hit, `SupportChat`).
 - Dev dependencies: vitest 3 → 4.1.12 and happy-dom 20 → 21.0.4, which clears the four `npm audit` findings (tinypool,
   @vitest/mocker, happy-dom). `allowScripts` now names every registry package with an install script: `esbuild` and
   `@swc/core` are allowed (their postinstall checks or fetches the native binary vite and the SWC React plugin build
